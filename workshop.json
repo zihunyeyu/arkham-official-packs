@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "arkham-official-packs",
+  "name": "Arkham Horror LCG Official Products",
+  "source": {
+    "id": "arkham-official-packs",
+    "name": "Arkham Horror LCG Official Products"
+  },
+  "packs": [],
+  "logic": [
+    {
+      "id": "arkham-official-packs",
+      "version": "1.0.7",
+      "kind": "product-catalog",
+      "title": {
+        "zh": "诡镇奇谈 LCG 官方产品",
+        "en": "Arkham Horror LCG Official Products"
+      },
+      "description": {
+        "zh": "发现官方产品新版，查看依赖和分卷，校验后本机安装。",
+        "en": "Discover official product releases, find their dependencies and verify the archives before installing locally."
+      },
+      "sourceRepo": "https://github.com/zihunyeyu/arkham-official-packs",
+      "releaseTag": "v1.0.7",
+      "signed": false,
+      "installHint": "下载、校验与本机安装 / Downloads, checksums and local installation\nhttps://zihunyeyu.github.io/arkham-official-packs/#install"
+    }
+  ]
+}
